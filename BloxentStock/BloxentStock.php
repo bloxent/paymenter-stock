@@ -35,7 +35,7 @@ use function Livewire\on;
 
 #[ExtensionMeta(
     name: 'Stock',
-    description: 'A waiting list that keeps the next free place, products that share what a machine has, and rules for who may order how much.',
+    description: 'A waiting list that keeps the next open place, products that share what a machine has, and rules for who may order how much.',
     version: '1.0.0',
     author: 'Bloxent by Zrzur',
     url: 'https://github.com/bloxent/paymenter-stock',
@@ -52,7 +52,7 @@ class BloxentStock extends Extension
     {
         return [
             ['name' => 'waiting', 'type' => 'checkbox', 'label' => 'Waiting list for products that are sold out', 'default' => true, 'required' => false],
-            ['name' => 'hours', 'type' => 'number', 'label' => 'How many hours a free place is kept', 'default' => 24, 'required' => false, 'description' => 'Then it goes to the next one in line.'],
+            ['name' => 'hours', 'type' => 'number', 'label' => 'How many hours an open place is kept', 'default' => 24, 'required' => false, 'description' => 'Then it goes to the next one in line.'],
             ['name' => 'few', 'type' => 'number', 'label' => 'Say how many are left from this number on', 'default' => 5, 'required' => false, 'description' => 'It is always the true number. 0 says nothing.'],
         ];
     }

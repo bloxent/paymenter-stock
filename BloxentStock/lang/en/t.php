@@ -3,11 +3,11 @@
 return [
     'menu' => 'Waiting lists',
     'out' => 'Sold out right now',
-    'text' => 'Get in line and the next free place is kept for you for :hours hours.',
+    'text' => 'Get in line and the next open place is kept for you for :hours hours.',
     'join' => 'Get in line',
     'login' => 'Sign in to get in line',
     'place' => 'You are number :n in line',
-    'soon' => 'A place will probably be free around :date.',
+    'soon' => 'A place will probably open around :date.',
     'told' => 'We tell you as soon as it is your turn.',
     'leave' => 'Leave the line',
     'kept' => 'A place is kept for you until :date',

@@ -1,6 +1,6 @@
 # Stock for Paymenter
 
-Sold out is not the end: people get in line, and the next free place is kept for the first of them. Products that run on the same machine share what it has. And you say who may order how much. By Bloxent, part of Zrzur.
+Sold out is not the end: people get in line, and the next open place is kept for the first of them. Products that run on the same machine share what it has. And you say who may order how much. By Bloxent, part of Zrzur.
 
 <!-- cover -->
 ![Stock for Paymenter: sold out? your place in line is kept](art/cover.png)
@@ -8,7 +8,7 @@ Sold out is not the end: people get in line, and the next free place is kept for
 
 - **A line in front of what is sold out.** One press on the page of the product, and people see their number.
 - **The place is really kept.** The first in line gets a message and has some hours, 24 if you change nothing. Nobody else can take it before, not in a second tab and not in the same second. Whoever does not come loses it to the next one.
-- **When will one be free?** Services that were cancelled end on a known day. From that the page says when it is probably somebody's turn, and says nothing if nobody can know.
+- **When will one open?** Services that were cancelled end on a known day. From that the page says when it is probably somebody's turn, and says nothing if nobody can know.
 - **Products that share a machine:** 256 GB of memory, one product takes 8, another 24. Each order leaves less for all of them, each end gives it back, and Paymenter's own stock always has the right number.
 - **Too much sold?** You see it in red words in the list, with how much is missing.
 - **Who may order:** so many at a time, so many ever, only after some days, or only with another product that is running. For products or whole categories, with everything inside them.
@@ -21,13 +21,13 @@ Sold out is not the end: people get in line, and the next free place is kept for
 
 ### A line in front of what is sold out
 
-People get in line, see their number, and when a place will probably be free.
+People get in line, see their number, and when a place will probably open.
 
 ![The page of a product that is sold out, with the place in line](art/page.webp)
 
 ### It is your turn
 
-The next free place is kept for the first in line. Nobody else can take it before.
+The next open place is kept for the first in line. Nobody else can take it before.
 
 ![The first page of a customer with a kept place](art/dashboard.webp)
 

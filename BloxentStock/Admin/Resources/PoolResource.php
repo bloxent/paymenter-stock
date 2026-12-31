@@ -52,7 +52,7 @@ class PoolResource extends Resource
             ->columns([
                 TextColumn::make('name')->label('Name')->searchable(),
                 TextColumn::make('size')->label('There is')->state(fn (Pool $record): string => self::say($record->size, $record)),
-                TextColumn::make('free')->label('Free')->state(fn (Pool $record): string => self::say(Places::room($record), $record))->color(fn (Pool $record): ?string => Places::room($record) < 0 ? 'danger' : null)
+                TextColumn::make('free')->label('Left')->state(fn (Pool $record): string => self::say(Places::room($record), $record))->color(fn (Pool $record): ?string => Places::room($record) < 0 ? 'danger' : null)
                     ->description(fn (Pool $record): ?string => Places::room($record) < 0 ? 'More was sold than there is' : null),
                 TextColumn::make('fits')->label('So many still fit')->state(fn (Pool $record): array => $record->parts->map(fn ($one): string => max(0, (int) floor(Places::room($record) / $one->takes + 1e-6)).' × '.($one->product?->name ?? '?'))->all())->listWithLineBreaks()->limitList(4),
             ])

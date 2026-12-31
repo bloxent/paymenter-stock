@@ -61,7 +61,7 @@ class WaitResource extends Resource
             ])
             ->recordActions([
                 Action::make('first')->label('Keep one now')->visible(fn (Wait $record): bool => $record->state === 'waits' && auth()->user()->hasPermission('admin.bxstock.update'))->requiresConfirmation()
-                    ->modalDescription('Keeps a place for this customer at once, before all others in line, also when nothing is free.')->action(fn (Wait $record) => Places::now($record)),
+                    ->modalDescription('Keeps a place for this customer at once, before all others in line, also when none is left.')->action(fn (Wait $record) => Places::now($record)),
                 Action::make('out')->label('Take out')->color('danger')->visible(fn (Wait $record): bool => in_array($record->state, ['waits', 'free'], true) && auth()->user()->hasPermission('admin.bxstock.update'))->requiresConfirmation()->action(fn (Wait $record) => Places::back($record, 'left')),
             ]);
     }
