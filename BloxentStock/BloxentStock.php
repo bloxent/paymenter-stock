@@ -36,7 +36,7 @@ use function Livewire\on;
 #[ExtensionMeta(
     name: 'Stock',
     description: 'A waiting list that keeps the next open place, products that share what a machine has, and rules for who may order how much.',
-    version: '1.0.0',
+    version: '1.0.1',
     author: 'Bloxent by Zrzur',
     url: 'https://github.com/bloxent/paymenter-stock',
     icon: 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSIzNyIgeT0iMTAiIHdpZHRoPSI1NCIgaGVpZ2h0PSI1MCIgcng9IjEzIiBmaWxsPSIjRjJBQjYyIi8+PHJlY3QgeD0iNTQiIHk9IjIzIiB3aWR0aD0iMjAiIGhlaWdodD0iNyIgcng9IjMuNSIgZmlsbD0iI0ZGRjFFMCIvPjxyZWN0IHg9IjciIHk9IjY2IiB3aWR0aD0iNTQiIGhlaWdodD0iNTAiIHJ4PSIxMyIgZmlsbD0iIzhFODdFMCIvPjxyZWN0IHg9IjI0IiB5PSI3OSIgd2lkdGg9IjIwIiBoZWlnaHQ9IjciIHJ4PSIzLjUiIGZpbGw9IiNFQUU2RkMiLz48cmVjdCB4PSI2NyIgeT0iNjYiIHdpZHRoPSI1NCIgaGVpZ2h0PSI1MCIgcng9IjEzIiBmaWxsPSIjNTc1MTk5Ii8+PHJlY3QgeD0iODQiIHk9Ijc5IiB3aWR0aD0iMjAiIGhlaWdodD0iNyIgcng9IjMuNSIgZmlsbD0iI0VBRTZGQyIvPjwvc3ZnPg==',
